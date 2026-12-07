@@ -1,6 +1,6 @@
 # Yuanmin Tang
 
-I’m a researcher at the Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS). I received my Ph.D. from the University of Chinese Academy of Sciences (UCAS) in 2026.
+I’m an Associate Researcher (Special Appointment) at the Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS). I received my Ph.D. from the University of Chinese Academy of Sciences (UCAS) in 2026.
 
 I work on multimodal retrieval, with a focus on training-free composed image retrieval and reliable memory for long egocentric videos.
 
