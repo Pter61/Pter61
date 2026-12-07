@@ -1,41 +1,13 @@
-<h2 align="center"> Hi! 👋 I'm Yuanmin Tang. </h2>
-<p align="center">
-  <a href="https://github.com/Pter61/Pter61">
-    <img src="https://img.shields.io/badge/dynamic/json?label=GitHub&query=%24.data.totalSubs&url=https%3A%2F%2Fapi.spencerwoo.com%2Fsubstats%2F%3Fsource%3Dgithub%26queryKey%3DPter61&labelColor=grey&color=181717&logo=github&longCache=true&style=flat-square&suffix=%20Followers">
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Pter61&label=Profile%20views&color=d9e3f0&style=flat">
-  <img src="https://img.shields.io/badge/D.Cs.-Univ.%20CAS%20(2021--now)-brightgreen?style=flat-square&color=181717&labelColor=499DF1">
-</p>
+# Yuanmin Tang
 
-A Ph.D. studying Artificial Intelligence in IIE-CAS/UCAS.
+I’m a researcher at the Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS). I received my Ph.D. from the University of Chinese Academy of Sciences (UCAS) in 2026.
 
-<!--
-### Hi there, welcome! 👋 
+I work on multimodal retrieval, with a focus on training-free composed image retrieval and reliable memory for long egocentric videos.
 
-**Loyalsoldier/Loyalsoldier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Academic homepage](https://pter61.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=gPohD_kAAAAJ) · [Email](mailto:tangyuanmin@iie.ac.cn)
 
-Here are some ideas to get you started:
+## Selected research
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-- 🔭 I’m currently working on **Vision-Language ALignment** and **Watermark**;
-- 😄 **Pronouns**: **Cross-Modal Sponsored Search**,  **Composed Image Retrieval** and **VLP Watermark**;
-- 📜 **Academic Profile**: [Homepage](https://pter61.github.io/).
-- 💬 **Ask me about anything** [here](https://github.com/Pter61/Pter61/issues).
-- 📫 **How to reach me**: [@Gmail](tangyuanmin6@gmail.com)
-
-
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=Pter61&count_private=true&show_icons=true&hide=prs" />
-</a>
-<a href="https://github.com/anuraghazra/convoychat">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pter61&layout=compact&count_private=true" />
-</a>
+- [SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval](https://openreview.net/forum?id=mabFRBx8a2) · NeurIPS 2026
+- [EgoMemory: Memory-Augmented Personalized Retrieval for Long-Context Egocentric Video](https://aclanthology.org/2026.findings-acl.362/) · Findings of ACL 2026
+- [OSrCIR: Reason-before-Retrieve](https://github.com/Pter61/osrcir) · CVPR 2025 Highlight
